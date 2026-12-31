@@ -24,7 +24,7 @@ export const metadata = {
     images: ["/hero.avif"],
     type: "website",
   },
-  verification: { google: "CODE_DE_SEARCH_CONSOLE" },
+  verification: { google: "sEPlB6RCb-CTCb00AxkTcJNzoF7AxDcoyj1ZFczMjNs" },
 };
 
 export default function RootLayout({ children }) {
