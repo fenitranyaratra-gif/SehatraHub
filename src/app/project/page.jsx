@@ -81,7 +81,7 @@ export default function StoryPage() {
         <section className="border-t border-[#302321]/15 py-20 text-center">
           <p className="text-lg">Discover my other work in language, hair wellness and art therapy.</p>
           <Link href="/founder/more"  rel="noopener noreferrer" className="mt-8 inline-block rounded-full bg-[#B92F3B] px-8 py-4 text-sm font-semibold text-white hover:bg-[#A92732]">
-            Discover More ↗
+            Discover More &#8599;&#xFE0E;
           </Link>
         </section>
       </div>

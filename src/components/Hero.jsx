@@ -124,7 +124,7 @@ export default function Hero() {
               className="inline-flex items-center gap-3 rounded-full bg-[#B92F3B] px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#A92732]"
             >
               Explore our programs
-              <span aria-hidden="true">↗</span>
+              <span aria-hidden="true">&#8599;&#xFE0E;</span>
             </Link>
           </motion.div>
         </motion.div>

@@ -68,7 +68,7 @@ export default function Header() {
           className="hidden rounded-full border border-white/80 px-6 py-2.5 text-[13px] font-semibold tracking-wide text-white transition-all duration-300 hover:bg-white hover:text-[#B92F3B] lg:block"
         >
           Donate
-          <span className="ml-2">↗</span>
+          <span className="ml-2">&#8599;&#xFE0E;</span>
         </Link>
 
         {/* Mobile button */}
@@ -103,7 +103,7 @@ export default function Header() {
             onClick={fermer}
             className="mt-3 rounded-full border border-white px-5 py-3 text-center text-sm font-semibold transition-colors hover:bg-white hover:text-[#B92F3B]"
           >
-            Donate ↗
+            Donate &#8599;&#xFE0E;
           </Link>
         </nav>
       )}

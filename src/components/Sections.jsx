@@ -261,7 +261,7 @@ export default function Sections() {
                       rel="noopener noreferrer"
                       className="block border-t border-[#302321]/20 py-4 text-sm font-semibold hover:text-[#B92F3B]"
                     >
-                      {nom} ↗
+                      {nom} &#8599;&#xFE0E;
                       <span className="mt-1 block font-normal text-[#302321]/60">
                         {desc}
                       </span>

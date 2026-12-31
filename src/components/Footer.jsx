@@ -3,11 +3,18 @@ import Link from "next/link";
 const socials = [
   {
     name: "LinkedIn",
-    href: "https://linkedin.com/company/sehatra-hub",
+    href: "https://www.linkedin.com/in/nambinina-razafiarivony-949040145/",
     icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-        strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"
-        className="h-5 w-5" aria-hidden="true">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="h-5 w-5"
+        aria-hidden="true"
+      >
         <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
         <rect width="4" height="12" x="2" y="9" />
         <circle cx="4" cy="4" r="2" />
@@ -16,22 +23,36 @@ const socials = [
   },
   {
     name: "Facebook",
-    href: "https://facebook.com/sehatrahub",
+    href: "https://www.facebook.com/annieline.arivony",
     icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-        strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"
-        className="h-5 w-5" aria-hidden="true">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="h-5 w-5"
+        aria-hidden="true"
+      >
         <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
       </svg>
     ),
   },
   {
     name: "Instagram",
-    href: "https://instagram.com/sehatrahub",
+    href: "https://www.instagram.com/stilnturfriendmbinina/",
     icon: (
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-        strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round"
-        className="h-5 w-5" aria-hidden="true">
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="h-5 w-5"
+        aria-hidden="true"
+      >
         <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
         <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
         <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
@@ -66,10 +87,8 @@ export default function Footer() {
     <footer className="relative overflow-hidden bg-[#24201F] text-[#F5F3EF]">
       <Ravinala />
       <div className="relative mx-auto max-w-7xl px-6 md:px-10">
-
         {/* Main footer */}
         <div className="grid gap-14 py-16 md:grid-cols-2 md:py-24">
-
           {/* Brand statement */}
           <div className="flex flex-col justify-between gap-10">
             <div>
@@ -82,9 +101,7 @@ export default function Footer() {
                 <br />
                 A culture to share.
                 <br />
-                <span className="text-[#C44A4A]">
-                  A community to grow.
-                </span>
+                <span className="text-[#C44A4A]">A community to grow.</span>
               </h2>
             </div>
 
@@ -96,8 +113,10 @@ export default function Footer() {
 
           {/* Navigation */}
           <div className="grid grid-cols-2 gap-10 md:grid-cols-2 md:pl-12 md:pt-3">
-
-            <nav aria-label="Footer navigation" className="flex flex-col items-start gap-4">
+            <nav
+              aria-label="Footer navigation"
+              className="flex flex-col items-start gap-4"
+            >
               <p className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#C44A4A]">
                 Explore
               </p>
@@ -127,10 +146,13 @@ export default function Footer() {
                 Antananarivo, Madagascar
               </p>
 
-              <p className="text-sm text-[#AAA29C]">
-                Open 6 days a week
-              </p>
-
+              <p className="text-sm text-[#AAA29C]">Open 6 days a week</p>
+              <a
+                href="mailto:razafynambi@gmail.com"
+                className="break-all text-sm text-[#D5D0CB] underline underline-offset-4 transition-colors hover:text-white"
+              >
+                razafynambi@gmail.com
+              </a>
               <div className="mt-2 flex items-center gap-5">
                 {socials.map(({ name, href, icon }) => (
                   <a

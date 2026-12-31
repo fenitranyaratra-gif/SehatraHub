@@ -190,7 +190,7 @@ export default function ContactPage() {
               className="inline-flex items-center gap-3 rounded-full bg-[#B92F3B] px-8 py-4 text-sm font-semibold text-white transition-all hover:-translate-y-1 hover:bg-[#A92732]"
             >
               Send your message
-              <span aria-hidden="true">↗</span>
+              <span aria-hidden="true">&#8599;&#xFE0E;</span>
             </button>
           </form>
         </section>

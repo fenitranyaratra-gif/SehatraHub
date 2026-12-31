@@ -153,7 +153,7 @@ export default function FounderPage() {
                       <span className="mt-1 block text-sm text-[#302321]/60">{detail}</span>
                     </span>
                     <span aria-hidden="true" className="text-2xl">
-                      {interne ? "→" : "↗"}
+                      {interne ? "→" : "&#8599;&#xFE0E;"}
                     </span>
                   </Lien>
                 </li>

@@ -99,7 +99,7 @@ export default function MorePage() {
             My work centers on honoring who you are while becoming who you are meant to be. Each service supports authentic growth and healing through knowledge and community.
           </p>
           <Link href="/donate"  rel="noopener noreferrer" className="mt-8 inline-block rounded-full bg-[#B92F3B] px-8 py-4 text-sm font-semibold text-white hover:bg-[#A92732]">
-            Donate ↗
+            Donate &#8599;&#xFE0E;
           </Link>
         </section>
       </div>

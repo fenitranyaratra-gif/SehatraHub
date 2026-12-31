@@ -162,7 +162,7 @@ export default function DonatePage() {
                     className="flex items-center justify-between gap-4 py-4 text-sm font-medium md:text-base"
                   >
                     <span>{item}</span>
-                    <span className="text-[#B92F3B]">↗</span>
+                    <span className="text-[#B92F3B]">&#8599;&#xFE0E;</span>
                   </li>
                 ))}
               </ul>
@@ -202,7 +202,7 @@ export default function DonatePage() {
               className="inline-flex items-center gap-3 rounded-full bg-[#B92F3B] px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#A92732]"
             >
               Contact us to donate
-              <span aria-hidden="true">↗</span>
+              <span aria-hidden="true">&#8599;&#xFE0E;</span>
             </Link>
           </div>
         </section>
