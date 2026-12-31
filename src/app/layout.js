@@ -10,8 +10,21 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+const description =
+  "SEHATRA Hub is a community learning and cultural hub at the TASC public high school in Alasora, Madagascar.";
+
 export const metadata = {
-  title: "Sehatra Hub",
+  metadataBase: new URL("https://sehatrahub.vercel.app/"),
+  title: "SEHATRA Hub · Community Learning Hub in Madagascar",
+  description,
+  openGraph: {
+    title: "SEHATRA Hub",
+    description,
+    siteName: "SEHATRA Hub",
+    images: ["/hero.avif"],
+    type: "website",
+  },
+  verification: { google: "CODE_DE_SEARCH_CONSOLE" },
 };
 
 export default function RootLayout({ children }) {
