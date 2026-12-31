@@ -1,7 +1,7 @@
 "use client";
-
+import { useState } from "react";
 const EMAIL = "fenitranyaratra@gmail.com";
-
+const CLE = "58abce34-f3d9-4a61-8e46-36b306c34b48";
 const objectifs = [
   "A well-equipped and regularly used school library.",
   "A vibrant, multi-purpose space for meetings and activities.",
@@ -27,14 +27,28 @@ const champ =
   "mt-3 w-full rounded-lg border border-white/20 bg-white/5 px-4 py-4 text-sm text-white outline-none transition placeholder:text-white/35 focus:border-[#C44A4A] focus:ring-2 focus:ring-[#C44A4A]/30";
 
 export default function ContactPage() {
-  const envoyer = (e) => {
+  const [statut, setStatut] = useState("");
+
+  const envoyer = async (e) => {
     e.preventDefault();
-    const d = new FormData(e.currentTarget);
-    const sujet = encodeURIComponent(`SEHATRA Hub: ${d.get("aim")}`);
-    const corps = encodeURIComponent(
-      `${d.get("inquiry")}\n\nReply to: ${d.get("email")}`,
-    );
-    window.location.href = `mailto:${EMAIL}?subject=${sujet}&body=${corps}`;
+    const form = e.currentTarget;
+    const d = new FormData(form);
+    d.append("access_key", CLE);
+    d.append("subject", `SEHATRA Hub: ${d.get("aim")}`);
+    setStatut("envoi");
+
+    try {
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: d,
+      });
+      const data = await res.json();
+      if (!data.success) throw new Error(data.message);
+      form.reset();
+      setStatut("ok");
+    } catch {
+      setStatut("erreur");
+    }
   };
 
   return (
@@ -75,7 +89,7 @@ export default function ContactPage() {
               What we aim to see.
             </h2>
 
-            <ul className="divide-y divide-[#302321]/15 border-y border-[#302321]/15">
+            <ul className="divide-y divide-[#302321]/15 border-t border-[#302321]/15">
               {objectifs.map((texte, i) => (
                 <li key={texte} className="flex gap-5 py-6">
                   <span className="text-sm font-semibold text-[#B92F3B]">
@@ -95,7 +109,7 @@ export default function ContactPage() {
               What we need to do.
             </h2>
 
-            <ol className="divide-y divide-[#302321]/15 border-y border-[#302321]/15">
+            <ol className="divide-y divide-[#302321]/15 border-t border-[#302321]/15">
               {actions.map((texte, i) => (
                 <li key={texte} className="flex gap-5 py-6">
                   <span className="text-sm font-semibold text-[#B92F3B]">
@@ -187,11 +201,16 @@ export default function ContactPage() {
 
             <button
               type="submit"
-              className="inline-flex items-center gap-3 rounded-full bg-[#B92F3B] px-8 py-4 text-sm font-semibold text-white transition-all hover:-translate-y-1 hover:bg-[#A92732]"
+              disabled={statut === "envoi"}
+              className="rounded-full bg-[#B92F3B] px-8 py-4 text-sm font-semibold text-white transition-colors hover:bg-[#A92732] disabled:opacity-60"
             >
-              Send your message
-              <span aria-hidden="true">&#8599;&#xFE0E;</span>
+              {statut === "envoi" ? "Sending..." : "Send your message"}
             </button>
+
+            <p role="status" className="text-sm text-white/80">
+              {statut === "ok" && "Thank you! Your message has been sent."}
+              {statut === "erreur" && "Something went wrong. Please try again."}
+            </p>
           </form>
         </section>
       </div>

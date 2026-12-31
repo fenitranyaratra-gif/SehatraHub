@@ -155,7 +155,7 @@ export default function DonatePage() {
                 What would help
               </p>
 
-              <ul className="divide-y divide-[#302321]/15 border-y border-[#302321]/15">
+              <ul className="divide-y divide-[#302321]/15 border-t border-[#302321]/15">
                 {b.liste.map((item) => (
                   <li
                     key={item}
