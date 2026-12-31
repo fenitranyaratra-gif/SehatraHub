@@ -2,7 +2,7 @@ export const metadata = { title: "Why SEHATRA Hub?" };
 
 // À REMPLACER : numéro au format international (sans + ni espaces) et adresse Gmail
 const WHATSAPP = "+261349159637";
-const EMAIL = "razafynambi@gmail.com";
+const EMAIL = "mbinina.razafiarivony@yahoo.com";
 
 const engagements = [
   [

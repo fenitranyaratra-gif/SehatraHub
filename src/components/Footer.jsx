@@ -148,10 +148,10 @@ export default function Footer() {
 
               <p className="text-sm text-[#AAA29C]">Open 6 days a week</p>
               <a
-                href="mailto:razafynambi@gmail.com"
+                href="mailto:mbinina.razafiarivony@yahoo.com"
                 className="break-all text-sm text-[#D5D0CB] underline underline-offset-4 transition-colors hover:text-white"
               >
-                razafynambi@gmail.com
+                mbinina.razafiarivony@yahoo.com
               </a>
               <div className="mt-2 flex items-center gap-5">
                 {socials.map(({ name, href, icon }) => (
